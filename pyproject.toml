@@ -1,0 +1,20 @@
+[project]
+name = "callmemaybe"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flake8>=7.4.1",
+    "mypy>=2.4.0",
+    "numpy>=2.2.6",
+    "pydantic>=2.14.1",
+    "llm_sdk",
+    "ascii>=3.6",
+    "moulinette",
+]
+
+[tool.uv.sources]
+llm_sdk = { path = "llm_sdk"}
+moulinette = { path = "moulinette"}
+#check sources, will do uv sync on .toml in llm_sdk 

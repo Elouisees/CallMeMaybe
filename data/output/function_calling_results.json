@@ -1,0 +1,7 @@
+[
+	{
+		"prompt": "Read C:\\Users\\john\\config.ini with latin-1 encodin",
+		"name": "fn_read_file",
+		"parameters": {"path": 1.0, "encoding": "encoding"}
+	}
+]
